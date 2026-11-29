@@ -245,18 +245,19 @@ TRANSP:TRANSPARENT
 X-SOURCE-URL:https://www.seriec.com/calendario
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🔴🔵 Guidonia Montecelio – Campobasso FC
+SUMMARY:🔴🔵 Guidonia Montecelio – Campobasso FC 3-0
 DTSTART;TZID=Europe/Rome:20261128T143000
 DTEND;TZID=Europe/Rome:20261128T163000
-DTSTAMP:20260827T120951Z
+DTSTAMP:20261129T073142Z
 UID:campobasso-2026-27-g16@calendario-rossoblu
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Serie C Girone B 2026/27 – 16ª giornata. Data e orario uffi
- cializzati.
-LAST-MODIFIED:20260918T182018Z
+ cializzati. Risultato: 3-0. Fonte: https://www.seriec.com/calendario
+LAST-MODIFIED:20261129T073142Z
 LOCATION:Stadio Città dell'Aria\, Guidonia Montecelio
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+X-SOURCE-URL:https://www.seriec.com/calendario
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Pescara
