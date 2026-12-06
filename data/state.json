@@ -63,15 +63,8 @@
     "campobasso-2026-27-g13@calendario-rossoblu": "1-1",
     "campobasso-2026-27-g14@calendario-rossoblu": "4-0",
     "campobasso-2026-27-g15@calendario-rossoblu": "3-3",
-    "campobasso-2026-27-g16@calendario-rossoblu": "3-0"
+    "campobasso-2026-27-g16@calendario-rossoblu": "3-0",
+    "campobasso-2026-27-g17@calendario-rossoblu": "0-1"
   },
-  "pending_results": {
-    "campobasso-2026-27-g17@calendario-rossoblu": {
-      "score": [
-        0,
-        1
-      ],
-      "first_seen": "2026-12-05T20:33:10+00:00"
-    }
-  }
+  "pending_results": {}
 }
