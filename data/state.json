@@ -64,15 +64,8 @@
     "campobasso-2026-27-g14@calendario-rossoblu": "4-0",
     "campobasso-2026-27-g15@calendario-rossoblu": "3-3",
     "campobasso-2026-27-g16@calendario-rossoblu": "3-0",
-    "campobasso-2026-27-g17@calendario-rossoblu": "0-1"
+    "campobasso-2026-27-g17@calendario-rossoblu": "0-1",
+    "campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu": "2-0"
   },
-  "pending_results": {
-    "campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu": {
-      "score": [
-        2,
-        0
-      ],
-      "first_seen": "2026-12-09T11:29:34+00:00"
-    }
-  }
+  "pending_results": {}
 }

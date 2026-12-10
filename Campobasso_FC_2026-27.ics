@@ -606,16 +606,17 @@ TRANSP:TRANSPARENT
 X-SOURCE-URL:https://www.seriec.com/coppa-italia/calendario
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🔴🔵 Campobasso FC – Spezia\n🏟️ Axum Molinari Stadium
+SUMMARY:🔴🔵 Campobasso FC – Spezia 2-0
 DTSTART;TZID=Europe/Rome:20261208T160000
 DTEND;TZID=Europe/Rome:20261208T180000
-DTSTAMP:20261103T232539Z
+DTSTAMP:20261210T030850Z
 UID:campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Quarti d
  i finale. Data ufficiale: 8 dicembre 2026. Orario ufficiale: 16:00. Fonte:
-  https://www.seriec.com/coppa-italia/calendario
-LAST-MODIFIED:20261106T112215Z
+  https://www.seriec.com/coppa-italia/calendario Risultato: 2-0. Fonte: htt
+ ps://www.seriec.com/coppa-italia/calendario
+LAST-MODIFIED:20261210T030850Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
