@@ -42,7 +42,9 @@
     "g38": "campobasso-2026-27-g38@calendario-rossoblu",
     "cup2": "campobasso-2026-27-coppa-r2-scafatese@calendario-rossoblu",
     "cup3": "campobasso-2026-27-coppa-ottavi-latina@calendario-rossoblu",
-    "cup4": "campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu"
+    "cup4": "campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu",
+    "cupsemiandata": "campobasso-2026-27-coppa-semifinale-andata-altamura@calendario-rossoblu",
+    "cupsemiritorno": "campobasso-2026-27-coppa-semifinale-ritorno-altamura@calendario-rossoblu"
   },
   "locked_results": {
     "campobasso-2026-27-coppa-cavese@calendario-rossoblu": "2-0",
@@ -65,7 +67,8 @@
     "campobasso-2026-27-g15@calendario-rossoblu": "3-3",
     "campobasso-2026-27-g16@calendario-rossoblu": "3-0",
     "campobasso-2026-27-g17@calendario-rossoblu": "0-1",
-    "campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu": "2-0"
+    "campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu": "2-0",
+    "campobasso-2026-27-g18@calendario-rossoblu": "1-1"
   },
   "pending_results": {}
 }
