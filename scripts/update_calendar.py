@@ -27,7 +27,11 @@ MONTHS = dict(zip('gen feb mar apr mag giu lug ago set ott nov dic'.split(), ran
 # The official site populates unconfirmed rounds with these default times.
 PLACEHOLDERS = {'00:00', '01:00', '15:00', '20:45'}
 LOG = logging.getLogger('calendar')
-EXTRA_CUP = {'campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu': ('campobasso', 'spezia')}
+EXTRA_CUP = {
+    'campobasso-2026-27-coppa-quarti-spezia@calendario-rossoblu': ('campobasso', 'spezia'),
+    'campobasso-2026-27-coppa-semifinale-andata-altamura@calendario-rossoblu': ('campobasso', 'altamura'),
+    'campobasso-2026-27-coppa-semifinale-ritorno-altamura@calendario-rossoblu': ('altamura', 'campobasso'),
+}
 
 
 def require(condition, message):
@@ -39,7 +43,7 @@ def norm(s):
     s = ''.join(c for c in unicodedata.normalize('NFKD', s.lower()) if not unicodedata.combining(c))
     s = re.sub(r'[^a-z0-9 ]', '', s).strip()
     return {'campobasso fc': 'campobasso', 'atalanta u23': 'atalanta under 23',
-            'guidonia montecelio': 'guidonia m'}.get(s, s)
+            'guidonia montecelio': 'guidonia m', 'team altamura': 'altamura'}.get(s, s)
 
 
 def text(node, selector):
@@ -107,7 +111,12 @@ def parse_cup(html):
                 require(all(0 <= n <= 15 for n in score), 'Risultato Coppa anomalo')
         rnd = row.find_parent(class_='coppa-match-round')
         require(rnd is not None, 'Turno Coppa assente')
-        records.append(dict(key=f'cup{rnd["data-round"]}', home=home, away=away,
+        key = f'cup{rnd["data-round"]}'
+        if (home, away) == ('campobasso', 'altamura'):
+            key = 'cupsemiandata'
+        elif (home, away) == ('altamura', 'campobasso'):
+            key = 'cupsemiritorno'
+        records.append(dict(key=key, home=home, away=away,
                             date=d.isoformat(), time=clock, score=score, source=CUP))
     require(records and len({r['key'] for r in records}) == len(records), 'Coppa assente o duplicata')
     return records
@@ -275,7 +284,7 @@ def main():
     raw, state = path.read_bytes(), json.loads(state_path.read_text())
     cal = validate(raw, baseline, state['locked_results'])
     if args.validate_only:
-        LOG.info('ICS valido: 38 giornate, 4 gare Coppa, UID e risultati preservati')
+        LOG.info('ICS valido: 38 giornate, UID e risultati preservati')
         return
     now = datetime.now(timezone.utc).replace(microsecond=0)
     records = parse_league(fetch(LEAGUE, ROOT/'artifacts')) + parse_cup(fetch(CUP, ROOT/'artifacts'))
