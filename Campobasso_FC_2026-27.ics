@@ -281,9 +281,9 @@ DTEND;TZID=Europe/Rome:20261212T193000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g18@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 18ª giornata. Data e orario uffic
- ializzati. Risultato finale: 1-1. Fonte: https://www.ostiamare.it/post/ost
- iamare-campobasso
+DESCRIPTION:Serie C Girone B 2026/27 – 18ª giornata. Data e orario uffi
+ cializzati. Risultato finale: 1-1. Fonte: https://www.ostiamare.it/post/os
+ tiamare-campobasso
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Pasquale Giannattasio\, Ostia
 STATUS:CONFIRMED
@@ -291,18 +291,19 @@ TRANSP:TRANSPARENT
 X-SOURCE-URL:https://www.ostiamare.it/post/ostiamare-campobasso
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🔴🔵 Campobasso FC – Reggiana
+SUMMARY:🔴🔵 Campobasso FC – Reggiana 1-0
 DTSTART;TZID=Europe/Rome:20261219T173000
 DTEND;TZID=Europe/Rome:20261219T193000
-DTSTAMP:20260827T120951Z
+DTSTAMP:20261220T050718Z
 UID:campobasso-2026-27-g19@calendario-rossoblu
-SEQUENCE:5
+SEQUENCE:6
 DESCRIPTION:Serie C Girone B 2026/27 – 19ª giornata. Data e orario uffi
- cializzati.
-LAST-MODIFIED:20261106T112215Z
+ cializzati. Risultato: 1-0. Fonte: https://www.seriec.com/calendario
+LAST-MODIFIED:20261220T050718Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+X-SOURCE-URL:https://www.seriec.com/calendario
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Pianese – Campobasso FC
@@ -325,16 +326,16 @@ DTEND;TZID=Europe/Rome:20270109T193000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g21@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 21ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 21ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Gubbio – Campobasso FC
@@ -343,16 +344,16 @@ DTEND;TZID=Europe/Rome:20270117T163000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g22@calendario-rossoblu
 SEQUENCE:4
-DESCRIPTION:Serie C Girone B 2026/27 – 22ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 22ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Pietro Barbetti\, Gubbio
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Vado
@@ -361,16 +362,16 @@ DTEND;TZID=Europe/Rome:20270123T163000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g23@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 23ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 23ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Grosseto
@@ -379,16 +380,16 @@ DTEND;TZID=Europe/Rome:20270131T143000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g24@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 24ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 24ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Pineto – Campobasso FC
@@ -397,16 +398,16 @@ DTEND;TZID=Europe/Rome:20270207T223000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g25@calendario-rossoblu
 SEQUENCE:4
-DESCRIPTION:Serie C Girone B 2026/27 – 25ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 25ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Mimmo Pavone-Alessandro Mariani\, Pineto
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Sambenedettese
@@ -415,16 +416,16 @@ DTEND;TZID=Europe/Rome:20270211T223000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g26@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 26ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 26ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Torres – Campobasso FC
@@ -433,16 +434,16 @@ DTEND;TZID=Europe/Rome:20270214T163000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g27@calendario-rossoblu
 SEQUENCE:4
-DESCRIPTION:Serie C Girone B 2026/27 – 27ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 27ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Vanni Sanna\, Sassari
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Ravenna
@@ -451,16 +452,16 @@ DTEND;TZID=Europe/Rome:20270220T163000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g28@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 28ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 28ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Perugia – Campobasso FC
@@ -469,16 +470,16 @@ DTEND;TZID=Europe/Rome:20270227T193000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g29@calendario-rossoblu
 SEQUENCE:4
-DESCRIPTION:Serie C Girone B 2026/27 – 29ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 29ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Renato Curi\, Perugia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Atalanta U23
@@ -487,16 +488,16 @@ DTEND;TZID=Europe/Rome:20270302T200000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g30@calendario-rossoblu
 SEQUENCE:5
-DESCRIPTION:Serie C Girone B 2026/27 – 30ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 30ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Forlì – Campobasso FC
@@ -505,16 +506,16 @@ DTEND;TZID=Europe/Rome:20270306T193000
 DTSTAMP:20261217T075814Z
 UID:campobasso-2026-27-g31@calendario-rossoblu
 SEQUENCE:4
-DESCRIPTION:Serie C Girone B 2026/27 – 31ª giornata. Data e orario uffic
- ializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: h
- ttps://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/26
- 27-81DIV.pdf
+DESCRIPTION:Serie C Girone B 2026/27 – 31ª giornata. Data e orario uffi
+ cializzati con comunicato Lega Pro n. 81/DIV del 16 dicembre 2026. Fonte: 
+ https://www.seriec.com/storage/app/media/comunicati/2026-2027/Campionato/2
+ 627-81DIV.pdf
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Tullo Morgagni\, Forlì
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027/
- Campionato/2627-81DIV.pdf
+X-SOURCE-URL:https://www.seriec.com/storage/app/media/comunicati/2026-2027
+ /Campionato/2627-81DIV.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Livorno – Campobasso FC\n🏟️ Armando Picchi
@@ -670,36 +671,37 @@ SUMMARY:🔴🔵 Campobasso FC – Team Altamura
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 DTSTAMP:20261217T075814Z
-UID:campobasso-2026-27-coppa-semifinale-andata-altamura@calendario-rossoblu
+UID:campobasso-2026-27-coppa-semifinale-andata-altamura@calendario-rossobl
+ u
 SEQUENCE:0
-DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Semifinal
- e di andata. Data ufficiale\; orario da definire. Fonte: https://www.serie
- c.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-tren
- italia
+DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Semifina
+ le di andata. Data ufficiale\; orario da definire. Fonte: https://www.seri
+ ec.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-tre
+ nitalia
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/news-detail/semifinali-sorteggio-coppa-
- italia-serie-c-regionale-trenitalia
+X-SOURCE-URL:https://www.seriec.com/news-detail/semifinali-sorteggio-coppa
+ -italia-serie-c-regionale-trenitalia
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Team Altamura – Campobasso FC
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 DTSTAMP:20261217T075814Z
-UID:campobasso-2026-27-coppa-semifinale-ritorno-altamura@calendario-rossobl
- u
+UID:campobasso-2026-27-coppa-semifinale-ritorno-altamura@calendario-rossob
+ lu
 SEQUENCE:0
-DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Semifinal
- e di ritorno. Data ufficiale\; orario da definire. Fonte: https://www.seri
- ec.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-tre
- nitalia
+DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Semifina
+ le di ritorno. Data ufficiale\; orario da definire. Fonte: https://www.ser
+ iec.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-tr
+ enitalia
 LAST-MODIFIED:20261217T075814Z
 LOCATION:Stadio Tonino D'Angelo\, Altamura
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/news-detail/semifinali-sorteggio-coppa-
- italia-serie-c-regionale-trenitalia
+X-SOURCE-URL:https://www.seriec.com/news-detail/semifinali-sorteggio-coppa
+ -italia-serie-c-regionale-trenitalia
 END:VEVENT
 END:VCALENDAR
