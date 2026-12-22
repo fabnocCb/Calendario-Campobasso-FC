@@ -668,40 +668,38 @@ X-SOURCE-URL:https://www.seriec.com/coppa-italia/calendario
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Campobasso FC – Team Altamura
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-DTSTAMP:20261217T075814Z
+DTSTART;TZID=Europe/Rome:20270113T180000
+DTEND;TZID=Europe/Rome:20270113T200000
+DTSTAMP:20261222T140807Z
 UID:campobasso-2026-27-coppa-semifinale-andata-altamura@calendario-rossobl
  u
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Semifina
  le di andata. Data ufficiale\; orario da definire. Fonte: https://www.seri
  ec.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-tre
  nitalia
-LAST-MODIFIED:20261217T075814Z
+LAST-MODIFIED:20261222T140807Z
 LOCATION:Axum Molinari Stadium\, Campobasso
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/news-detail/semifinali-sorteggio-coppa
- -italia-serie-c-regionale-trenitalia
+X-SOURCE-URL:https://www.seriec.com/coppa-italia/calendario
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🔴🔵 Team Altamura – Campobasso FC
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-DTSTAMP:20261217T075814Z
+DTSTART;TZID=Europe/Rome:20270126T180000
+DTEND;TZID=Europe/Rome:20270126T200000
+DTSTAMP:20261222T140807Z
 UID:campobasso-2026-27-coppa-semifinale-ritorno-altamura@calendario-rossob
  lu
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Coppa Italia Serie C Regionale Trenitalia 2026/27 – Semifina
  le di ritorno. Data ufficiale\; orario da definire. Fonte: https://www.ser
  iec.com/news-detail/semifinali-sorteggio-coppa-italia-serie-c-regionale-tr
  enitalia
-LAST-MODIFIED:20261217T075814Z
+LAST-MODIFIED:20261222T140807Z
 LOCATION:Stadio Tonino D'Angelo\, Altamura
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SOURCE-URL:https://www.seriec.com/news-detail/semifinali-sorteggio-coppa
- -italia-serie-c-regionale-trenitalia
+X-SOURCE-URL:https://www.seriec.com/coppa-italia/calendario
 END:VEVENT
 END:VCALENDAR
